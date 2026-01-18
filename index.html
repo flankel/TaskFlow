@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | チームの生産性を最大化するワークスペース</title>
+    <meta name="description" content="タスク管理、ドキュメント、チャットをひとつに。TaskFlowはリモートワーク時代の新しいスタンダードです。">
+    <!-- Tailwind CSS (デザイン用) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts (Inter & Noto Sans JP) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', 'Noto Sans JP', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #EFF6FF 0%, #FFFFFF 100%); }
+    </style>
+</head>
+<body class="text-slate-800 antialiased bg-white">
+
+    <!-- ヘッダー -->
+    <header class="fixed w-full bg-white/90 backdrop-blur-md border-b border-slate-100 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- ロゴ -->
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold">T</div>
+                    <span class="text-xl font-bold tracking-tight text-slate-900">TaskFlow</span>
+                </div>
+                
+                <!-- ナビゲーション（PCのみ表示） -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                    <a href="#features" class="hover:text-blue-600 transition">機能</a>
+                    <a href="#solutions" class="hover:text-blue-600 transition">解決策</a>
+                    <a href="#pricing" class="hover:text-blue-600 transition">料金</a>
+                    <a href="#customers" class="hover:text-blue-600 transition">導入事例</a>
+                </nav>
+
+                <!-- ボタン -->
+                <div class="flex items-center gap-4">
+                    <a href="#" class="text-sm font-medium text-slate-600 hover:text-slate-900 hidden sm:block">ログイン</a>
+                    <a href="#" class="px-4 py-2 bg-blue-600 text-white text-sm font-bold rounded-full hover:bg-blue-700 transition shadow-md shadow-blue-200">
+                        無料で試す
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section class="pt-32 pb-20 hero-gradient overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+            <!-- テキストエリア -->
+            <div class="md:w-1/2 mb-12 md:mb-0 text-center md:text-left z-10">
+                <span class="inline-block py-1 px-3 rounded-full bg-blue-100 text-blue-700 text-xs font-bold mb-6 border border-blue-200">
+                    NEW: AIアシスタント機能リリース 🚀
+                </span>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 leading-tight mb-6">
+                    チームの仕事を<br>
+                    <span class="text-blue-600">もっとシンプルに。</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 max-w-lg mx-auto md:mx-0 leading-relaxed">
+                    タスク管理、ドキュメント、チャット。バラバラだったツールをTaskFlowひとつに集約。<br>
+                    無駄な会議を減らし、本来の業務に集中しましょう。
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#" class="px-8 py-4 bg-blue-600 text-white text-lg font-bold rounded-lg hover:bg-blue-700 transition shadow-lg text-center">
+                        無料で始める
+                    </a>
+                    <a href="#" class="px-8 py-4 bg-white text-slate-700 text-lg font-bold rounded-lg border border-slate-200 hover:bg-slate-50 transition text-center flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        デモを見る
+                    </a>
+                </div>
+                <p class="mt-4 text-xs text-slate-500">※ クレジットカード登録不要。14日間無料トライアル。</p>
+            </div>
+            
+            <!-- 画像エリア（ダッシュボードイメージ） -->
+            <div class="md:w-1/2 relative">
+                <div class="relative rounded-xl shadow-2xl overflow-hidden border border-slate-200 bg-white">
+                    <!-- ダミーUI画像 -->
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop" alt="TaskFlow Dashboard" class="w-full h-auto object-cover opacity-95">
+                    <!-- フローティング要素（演出） -->
+                    <div class="absolute bottom-6 left-6 bg-white p-4 rounded-lg shadow-lg border border-slate-100 flex items-center gap-3 animate-bounce hidden lg:flex">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-600">✓</div>
+                        <div>
+                            <p class="text-xs text-slate-500">Project Alpha</p>
+                            <p class="text-sm font-bold text-slate-800">タスク完了しました！</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 背景の装飾 -->
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -z-10"></div>
+                <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-purple-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -z-10"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 導入企業ロゴ（Social Proof） -->
+    <section class="py-10 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-sm font-semibold text-slate-500 mb-6 tracking-wide">業界をリードする2,000社以上が導入中</p>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-60 grayscale">
+                <!-- テキストでロゴを表現 -->
+                <span class="text-xl font-bold font-serif text-slate-800">Acme Corp</span>
+                <span class="text-xl font-bold text-slate-800 italic">GlobalTech</span>
+                <span class="text-xl font-bold text-slate-800 tracking-tighter">interify</span>
+                <span class="text-xl font-bold text-slate-800 font-mono">BLOCKS</span>
+                <span class="text-xl font-bold text-slate-800">Nebula</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 機能紹介 -->
+    <section id="features" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">なぜ、TaskFlowなのか？</h2>
+                <p class="text-lg text-slate-600">
+                    リモートワークやハイブリッドワークで生じがちなコミュニケーションの壁を取り払い、
+                    チームが同じ方向を向いて走れるように設計されています。
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Feature 1 -->
+                <div class="p-8 rounded-2xl bg-slate-50 hover:bg-white hover:shadow-xl transition border border-transparent hover:border-slate-100 group">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                        <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">リアルタイム連携</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        チャットとタスクが連動。会話の中で生まれたタスクをワンクリックで登録し、進捗もリアルタイムに共有されます。
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-8 rounded-2xl bg-slate-50 hover:bg-white hover:shadow-xl transition border border-transparent hover:border-slate-100 group">
+                    <div class="w-14 h-14 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 mb-6 group-hover:bg-purple-600 group-hover:text-white transition">
+                        <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+                    </div>
+                    <div class="flex items-center gap-2 mb-3">
+                        <h3 class="text-xl font-bold text-slate-900">見える化と分析</h3>
+                    </div>
+                    <p class="text-slate-600 leading-relaxed">
+                        誰がどのくらいタスクを抱えているか自動で可視化。ボトルネックを早期に発見し、業務配分を最適化できます。
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-8 rounded-2xl bg-slate-50 hover:bg-white hover:shadow-xl transition border border-transparent hover:border-slate-100 group">
+                    <div class="w-14 h-14 bg-green-100 rounded-xl flex items-center justify-center text-green-600 mb-6 group-hover:bg-green-600 group-hover:text-white transition">
+                        <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" /></svg>
+                    </div>
+                    <div class="flex items-center gap-2 mb-3">
+                        <h3 class="text-xl font-bold text-slate-900">外部ツール統合</h3>
+                    </div>
+                    <p class="text-slate-600 leading-relaxed">
+                        Slack, GitHub, Zoom, Google Calendarなど、普段お使いのツールとシームレスに連携。画面の切り替えを減らします。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 料金プラン -->
+    <section id="pricing" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">シンプルな料金プラン</h2>
+                <p class="text-slate-400">初期費用0円。まずは無料でお試しください。</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Free Plan -->
+                <div class="bg-slate-800 rounded-2xl p-8 border border-slate-700">
+                    <h3 class="text-xl font-semibold text-slate-300 mb-2">Free</h3>
+                    <div class="text-4xl font-bold mb-6">¥0<span class="text-sm font-normal text-slate-500">/月</span></div>
+                    <p class="text-slate-400 text-sm mb-6">個人や小規模チーム向け</p>
+                    <ul class="space-y-4 mb-8 text-sm text-slate-300">
+                        <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> ユーザー数 5名まで</li>
+                        <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> プロジェクト数 無制限</li>
+                        <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> 1週間の履歴保存</li>
+                    </ul>
+                    <a href="#" class="block w-full py-3 text-center rounded-lg border border-slate-600 hover:bg-slate-700 transition font-semibold">無料で始める</a>
+                </div>
+
+                <!-- Pro Plan (Recommended) -->
+                <div class="bg-white text-slate-900 rounded-2xl p-8 border-4 border-blue-600 relative transform scale-105 shadow-2xl">
+                    <div class="absolute top-0 right-0 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">POPULAR</div>
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">Business</h3>
+                    <div class="text-4xl font-bold mb-6">¥980<span class="text-sm font-normal text-slate-500">/月・名</span></div>
+                    <p class="text-slate-500 text-sm mb-6">成長中の企業・チームに最適</p>
+                    <ul class="space-y-4 mb-8 text-sm font-medium">
+                        <li class="flex items-center"><span class="text-blue-600 mr-2">✓</span> <strong>ユーザー数 無制限</strong></li>
+                        <li class="flex items-center"><span class="text-blue-600 mr-2">✓</span> 全機能へのアクセス</li>
+                        <li class="flex items-center"><span class="text-blue-600 mr-2">✓</span> ゲスト招待機能</li>
+                        <li class="flex items-center"><span class="text-blue-600 mr-2">✓</span> 優先サポート</li>
+                    </ul>
+                    <a href="#" class="block w-full py-3 text-center rounded-lg bg-blue-600 text-white hover:bg-blue-700 transition font-bold shadow-lg">トライアルを開始</a>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="bg-slate-800 rounded-2xl p-8 border border-slate-700">
+                    <h3 class="text-xl font-semibold text-slate-300 mb-2">Enterprise</h3>
+                    <div class="text-4xl font-bold mb-6">Custom</div>
+                    <p class="text-slate-400 text-sm mb-6">大規模組織・セキュリティ重視</p>
+                    <ul class="space-y-4 mb-8 text-sm text-slate-300">
+                        <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> SSO (シングルサインオン)</li>
+                        <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> 監査ログ</li>
+                        <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> 専任サクセスマネージャー</li>
+                    </ul>
+                    <a href="#" class="block w-full py-3 text-center rounded-lg border border-slate-600 hover:bg-slate-700 transition font-semibold">お問い合わせ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAセクション -->
+    <section class="py-20 bg-blue-50">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-slate-900 mb-6">さあ、チームの可能性を広げよう</h2>
+            <p class="text-lg text-slate-600 mb-10">
+                導入はたったの3分。複雑な設定は必要ありません。<br>
+                まずは14日間の無料トライアルで、その効果を実感してください。
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#" class="px-8 py-4 bg-blue-600 text-white text-lg font-bold rounded-lg hover:bg-blue-700 transition shadow-lg">
+                    無料でアカウント作成
+                </a>
+                <a href="#" class="px-8 py-4 bg-white text-slate-700 text-lg font-bold rounded-lg border border-slate-200 hover:bg-white transition shadow-sm">
+                    資料をダウンロード
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="bg-white border-t border-slate-100 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-4">Product</h4>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li><a href="#" class="hover:text-blue-600">機能一覧</a></li>
+                        <li><a href="#" class="hover:text-blue-600">料金プラン</a></li>
+                        <li><a href="#" class="hover:text-blue-600">導入事例</a></li>
+                        <li><a href="#" class="hover:text-blue-600">アップデート情報</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-4">Resources</h4>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li><a href="#" class="hover:text-blue-600">ブログ</a></li>
+                        <li><a href="#" class="hover:text-blue-600">ヘルプセンター</a></li>
+                        <li><a href="#" class="hover:text-blue-600">コミュニティ</a></li>
+                        <li><a href="#" class="hover:text-blue-600">APIドキュメント</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li><a href="#" class="hover:text-blue-600">会社概要</a></li>
+                        <li><a href="#" class="hover:text-blue-600">採用情報</a></li>
+                        <li><a href="#" class="hover:text-blue-600">ニュース</a></li>
+                        <li><a href="#" class="hover:text-blue-600">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li><a href="#" class="hover:text-blue-600">利用規約</a></li>
+                        <li><a href="#" class="hover:text-blue-600">プライバシーポリシー</a></li>
+                        <li><a href="#" class="hover:text-blue-600">特定商取引法に基づく表記</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row justify-between items-center border-t border-slate-100 pt-8">
+                <div class="flex items-center gap-2 mb-4 md:mb-0">
+                    <div class="w-6 h-6 bg-blue-600 rounded flex items-center justify-center text-white text-xs font-bold">T</div>
+                    <span class="font-bold text-slate-800">TaskFlow</span>
+                </div>
+                <p class="text-sm text-slate-500">&copy; 2024 TaskFlow Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
